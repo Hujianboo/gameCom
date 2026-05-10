@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>作品展示</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+          "Microsoft YaHei", sans-serif;
+        color: #222;
+        background: #f7f7f7;
+      }
+
+      main {
+        width: min(960px, calc(100% - 32px));
+        margin: 0 auto;
+        padding: 48px 0;
+      }
+
+      h1 {
+        margin: 0 0 12px;
+        font-size: 32px;
+        font-weight: 600;
+      }
+
+      .intro {
+        margin: 0 0 28px;
+        color: #666;
+        line-height: 1.7;
+      }
+
+      .site-list {
+        display: grid;
+        gap: 16px;
+      }
+
+      .site-item {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        padding: 20px;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        background: #fff;
+        color: inherit;
+        text-decoration: none;
+      }
+
+      .site-item:hover,
+      .site-item:focus-visible {
+        border-color: #222;
+      }
+
+      .site-info {
+        min-width: 0;
+      }
+
+      .site-info h2 {
+        margin: 0 0 8px;
+        font-size: 20px;
+        font-weight: 600;
+      }
+
+      .site-info p {
+        margin: 0;
+        color: #777;
+        overflow-wrap: anywhere;
+      }
+
+      .site-link {
+        flex: 0 0 auto;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 40px;
+        padding: 0 16px;
+        border: 1px solid #222;
+        border-radius: 6px;
+        color: #222;
+        text-decoration: none;
+        font-size: 14px;
+        background: #fff;
+      }
+
+      .site-link:hover,
+      .site-link:focus-visible {
+        color: #fff;
+        background: #222;
+      }
+
+      @media (max-width: 640px) {
+        main {
+          width: min(100% - 24px, 960px);
+          padding: 32px 0;
+        }
+
+        h1 {
+          font-size: 28px;
+        }
+
+        .site-item {
+          align-items: flex-start;
+          flex-direction: column;
+        }
+
+        .site-link {
+          width: 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>作品展示</h1>
+      <p class="intro">这里整理了三个可访问的网站入口。</p>
+
+      <section class="site-list" aria-label="网站列表">
+        <a
+          class="site-item"
+          href="https://bubbleshooter-production.up.railway.app/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <div class="site-info">
+            <h2>泡泡射手</h2>
+            <p>https://bubbleshooter-production.up.railway.app/</p>
+          </div>
+          <span class="site-link">打开新页面</span>
+        </a>
+
+        <a
+          class="site-item"
+          href="https://bunny-production-02ba.up.railway.app/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <div class="site-info">
+            <h2>小兔快跑</h2>
+            <p>https://bunny-production-02ba.up.railway.app/</p>
+          </div>
+          <span class="site-link">打开新页面</span>
+        </a>
+
+        <a
+          class="site-item"
+          href="https://clothes-production-cf02.up.railway.app/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <div class="site-info">
+            <h2>撕掉他的衣服</h2>
+            <p>https://clothes-production-cf02.up.railway.app/</p>
+          </div>
+          <span class="site-link">打开新页面</span>
+        </a>
+      </section>
+    </main>
+  </body>
+</html>
